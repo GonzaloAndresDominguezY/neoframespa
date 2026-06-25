@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{PROJECT_TITLE}} | NeoFrame SPA</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navbar -->
+    {{NAVBAR}}
+
+    <!-- Project Hero -->
+    <section class="project-detail-hero">
+        <div class="container">
+            <div class="project-hero-content">
+                <p class="project-label">— PROYECTO DESTACADO</p>
+                <h1>{{PROJECT_TITLE}}</h1>
+                <p class="project-hero-description">{{PROJECT_SUMMARY}}</p>
+                <div class="project-hero-meta">
+                    <span>{{PROJECT_TYPE}}</span>
+                    <span>{{PROJECT_DURATION}}</span>
+                    <span>{{PROJECT_LOCATION}}</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Detail Gallery & Content -->
+    <section class="project-detail-details">
+        <div class="container">
+            <div class="project-detail-gallery">
+                <!-- Agrega más bloques .project-gallery-item según necesites. -->
+                <div class="project-gallery-item project-gallery-item--large">
+                    <img src="../assets/images/{{PROJECT_IMAGE_1}}" alt="{{PROJECT_TITLE}}">
+                </div>
+                <div class="project-gallery-item project-gallery-item--tall">
+                    <img src="../assets/images/{{PROJECT_IMAGE_2}}" alt="{{PROJECT_TITLE}} detalle">
+                </div>
+                <div class="project-gallery-item project-gallery-item--square">
+                    <img src="../assets/images/{{PROJECT_IMAGE_3}}" alt="{{PROJECT_TITLE}} segundo plano">
+                </div>
+                <div class="project-gallery-item project-gallery-item--small">
+                    <img src="../assets/images/{{PROJECT_IMAGE_4}}" alt="{{PROJECT_TITLE}} adicional">
+                </div>
+            </div>
+
+            <div class="project-detail-blocks">
+                <article class="project-detail-block">
+                    <h2>{{SECTION_1_TITLE}}</h2>
+                    <p>{{SECTION_1_TEXT}}</p>
+                </article>
+
+                <article class="project-detail-block">
+                    <h3>{{SECTION_2_TITLE}}</h3>
+                    <ul>
+                        <li>{{SECTION_2_ITEM_1}}</li>
+                        <li>{{SECTION_2_ITEM_2}}</li>
+                        <li>{{SECTION_2_ITEM_3}}</li>
+                    </ul>
+                </article>
+
+                <article class="project-detail-block">
+                    <h3>{{SECTION_3_TITLE}}</h3>
+                    <p>{{SECTION_3_TEXT}}</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    {{FOOTER}}
+
+    <script src="../assets/js/script.js"></script>
+</body>
+</html>
